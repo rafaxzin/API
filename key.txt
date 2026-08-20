@@ -1,0 +1,4 @@
+key : 280a676466644da2b65125546262008
+
+
+http://api.weatherapi.com/v1//current.json
